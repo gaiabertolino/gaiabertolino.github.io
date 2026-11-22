@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AIM: Explore — Gaia A. Bertolino</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/img/brain.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../talks/talks.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="inner">
+      <a class="brand" href="../index.html">Gaia A. Bertolino</a>
+      <nav class="topnav"><a href="../index.html">Home</a><a href="../index.html#mentorship">Mentorship</a></nav>
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme">☾</button>
+    </div>
+  </header>
+  <main>
+    <a class="back" href="../index.html#mentorship">← Mentorship</a>
+    <article class="card">
+      <div class="talk-top"><time datetime="2026">2026</time><span class="talk-tag">Coach</span></div>
+      <h1>AIM: Explore</h1>
+      <p class="venue">University of Cambridge</p>
+      <p>Coach for AIM: Explore, a free widening-participation programme run by the University of Cambridge that helps MPhil and PhD applicants prepare their applications to Cambridge.</p>
+      <p>Each applicant is paired with a current Cambridge PhD student for two one-to-one online sessions, tailored to their needs: research proposal, supporting documents, funding, interview preparation and insights into postgraduate life at Cambridge. The 2026-27 cycle supports applicants from September 2026 to March 2027, for entry in 2027-28.</p>
+      <!-- Add your experience, photos or notes here -->
+      <div class="links"><a class="btn" href="https://www.postgraduate.study.cam.ac.uk/events/aim-applicant-support-programme/aim-explore">Programme <span aria-hidden="true">↗</span></a></div>
+    </article>
+  </main>
+  <script>
+    const root=document.documentElement,btn=document.getElementById('themeToggle');
+    let saved=null;try{saved=localStorage.getItem('theme')}catch(e){}
+    if(saved){root.setAttribute('data-theme',saved);btn.textContent=saved==='dark'?'☾':'☼';}
+    btn.addEventListener('click',()=>{const n=root.getAttribute('data-theme')==='dark'?'light':'dark';root.setAttribute('data-theme',n);btn.textContent=n==='dark'?'☾':'☼';try{localStorage.setItem('theme',n)}catch(e){}});
+  </script>
+</body>
+</html>
