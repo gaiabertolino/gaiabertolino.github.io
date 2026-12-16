@@ -1,0 +1,302 @@
+
+\documentclass[letterpaper,11pt]{article}
+\usepackage{changepage}
+\usepackage{ragged2e}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\input{glyphtounicode}
+
+% ---------- FONT OPTIONS ----------
+% sans-serif
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% serif
+% \usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-1in} % Default was -.5in
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+% (unica dimensione per TUTTI i titoli di sezione: se pag. 2 sfora,
+%  cambia \large in \normalsize qui, non nei singoli \section)
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Subsection formatting
+\titleformat{\subsection}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{\hspace{-.15in}}{0em}{}[\color{black}\vspace{-8pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% ---------- CUSTOM COMMANDS ----------
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\setlength{\footskip}{4.08003pt}
+
+% ---------- START OF DOCUMENT ----------
+\begin{document}
+% ---------- HEADING----------
+% \begin{flushright}
+%   % \vspace{-4pt}
+%   \color{gray}
+%   \item
+%   Last Updated on July 4th, 2024
+% \end{flushright}
+\def\house{\hbox{\kern3pt \vbox to13pt{}% 
+   \pdfliteral{q 0 0 m 0 5 l 5 10 l 10 5 l 10 0 l 7 0 l 7 5 l 3 5 l 3 0 l f
+               1 j 1 J -2 5 m 5 12 l 12 5 l S Q }%
+   \kern 13pt}}
+% \vspace (senza *) a inizio pagina viene scartato: serve \vspace*.
+% Valore scelto per riprodurre lo spazio che ottenevi prima (~24pt).
+\vspace*{24pt}
+
+\begin{center}
+    \textbf{\Huge \scshape Gaia A. Bertolino} \\ \vspace{10pt}
+    \small 
+    Cambridge, UK $|$
+    %Age: 24 $|$
+    gab62@cam.ac.uk $|$
+    %+39 338 37 53 628 $|$
+    \faIcon{github}
+    \href{https://gaiabertolino.github.io/}{\underline{gaiabertolino}}\quad
+    \faIcon{linkedin}
+    \href{https://www.linkedin.com/in/gaia-assunta-bertolino}{\underline{gaiabertolino}}
+    %\faIcon{envelope}
+    %\href{mailto:gaiabertolinoassunta@gmail.com}
+    %{\underline{gaiabertolinoassunta@gmail.com}}
+\end{center}
+\begin{adjustwidth}{0.5cm}{0cm}
+\begin{justify}
+Marie Sk\l{}odowska-Curie-funded PhD student developing \textbf{trustworthy multimodal conversational AI for respiratory health assessment}. My research combines \textbf{machine learning, uncertainty quantification, selective prediction, and robustness analysis} to design systems that can operate reliably on heterogeneous and noisy real-world data for health diagnosis. 
+% \textbf{Co-inventor on a filed patent} for next-generation smart eyewear technology and \textbf{CTO of a Southern Italy-based startup} translating research into deployable solutions. 
+Strong interest in human-centric machine intelligence, reliable decision-making, and learning under \textbf{real-world deployment and constraints}.
+\end{justify}
+\end{adjustwidth}
+\vspace{6pt}
+
+
+% ---------- EDUCATION ----------
+\section{Education and Training}
+\resumeSubHeadingListStart
+\vspace{10pt}
+
+\resumeSubheading
+  {Marie Sk\l{}odowska-Curie PhD Student}
+  {Sep. 2025 -- Present}
+  {University of Cambridge, UK}
+  {}\\
+{\begin{justify}
+PhD student funded by the \textbf{Marie Sk\l{}odowska-Curie} \href{https://ant-dn.eu/}{\underline{ANT Network}}. Based at the \textbf{University of Cambridge, Department of Computer Science and Technology}, under the supervision of Prof. Cecilia Mascolo, head of the Mobile Systems Lab, with co-supervision from Prof. Qiang Wang at \textbf{TU Delft} and Dr. Milan Petkovi\'c at \textbf{Philips Research} and \textbf{TU Eindhoven}. \vspace{5pt}\\
+% The research follows a strongly quantitative and experimental methodology, involving evaluation across heterogeneous respiratory datasets, comparison of model architectures and prompting strategies, analysis of error and confidence patterns, and measurement of the trade-off between predictive performance and coverage. 
+Research on \textbf{multimodal AI for health analysis}, combining respiratory audio and clinical text, and on \textbf{clinical conversational AI}, with a focus on uncertainty quantification, selective prediction (abstention), and robustness across heterogeneous datasets. 
+A central objective is to \textbf{prevent models from converting insufficient evidence into confident but potentially misleading clinical responses}. 
+\end{justify}}
+
+\resumeSubheading
+  {MSc in Computer Engineering, Artificial Intelligence and Machine Learning}
+  {2022 -- 2025}
+  {University of Calabria, Italy}
+  {Grade: 105/110}\\
+{\begin{justify}
+\textbf{Thesis research internship at the University of Cambridge} (Jan.--July 2025, Department of Computer Science and Technology), supervised by Prof. Cecilia Mascolo and Prof. Domenico Talia and fully funded by an \textbf{Erasmus MOST} (Overseas) scholarship. Developed \textbf{RA-QA}, the first open-source \textbf{respiratory-audio question answering} system, combining audio-text integration and robust learning under limited data. \vspace{5pt}\\
+Trained in machine and deep learning, statistical learning, computer vision, NLP and information retrieval, data mining and network analysis, knowledge representation, cloud and distributed systems, and the ethical and legal aspects of AI.
+\vspace{5pt}\\\textbf{Awarded a full scholarship each year} (tuition, accommodation, and stipend). \\
+Average grade: 26.46/30 \,-\, GPA: 3.615.
+\end{justify}}
+
+\resumeSubheading
+  {BSc in Computer Engineering}
+  {2019 -- 2022}
+  {University of Calabria, Italy}
+  {Grade: 106/110}\\
+{\begin{justify}
+\textbf{Thesis internship at Cap4Lab, Luxembourg} (Oct.--Dec. 2021): API development for IoT applications with the MuleSoft suite. Supervisor: Prof. Giancarlo Fortino (\textbf{Clarivate Highly Cited Researcher}, five consecutive years). \vspace{5pt}\\
+Trained in software engineering (object-oriented design, algorithms, databases), computer systems (operating systems, parallel computing, digital electronics, telecommunications), robotics, automation and control, and the underlying mathematics and physics.
+\vspace{5pt}\\\textbf{Awarded a full scholarship each year} (tuition, accommodation, and stipend). \\
+Average grade: 26.25/30 \,-\, GPA: 3.4.
+\end{justify}}
+\resumeSubHeadingListEnd
+
+\newpage
+\vspace*{1cm}
+
+\section{Language competence}
+\resumeSubHeadingListStart
+  \resumeProjectHeading{\scriptsize \textbf{Italian} $|$ Mother-tongue \hspace{0.1em} $\bullet$ \hspace{0.1em} 
+  \textbf{French} $|$ Conversational \hspace{0.1em} $\bullet$ \hspace{0.1em} 
+  \textbf{English} $|$ \textit{Cambridge Advanced} (CAE) -- Score: 194 (C1), 
+  \textit{IELTS} -- Score: 8.0 (C1)}{}
+\resumeSubHeadingListEnd
+
+\section{Scholarships \& International Experience}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\small \textbf{Young Envoys Scholarship (YES)}}{2026}
+    {\small{\begin{justify}
+    Selected for the Young Envoys Scholarship programme with the Cambridge University Engineering Society, visiting universities including \textbf{Xi'an Jiaotong University}, \textbf{Northwestern Polytechnical University}, \textbf{Chang'an University}, \textbf{Hunan University}, and the \textbf{University of Electronic Science and Technology of China}.
+    \end{justify}}}
+\resumeSubHeadingListEnd
+
+% \section{Qualifications}
+% \resumeSubHeadingListStart
+%   \resumeSubheading
+%   {\small \textbf{Licensed Junior Engineer (Italy)}}{2023}
+%   {University of Calabria}{Grade: 56/60}
+%   {\small{\begin{justify}
+%   National professional qualification; member of the Catanzaro Young Engineers Committee and technical speaker.
+%   \end{justify}}}
+% \resumeSubHeadingListEnd
+
+\section{Teaching and Mentoring}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\small \textbf{Undergraduate Supervisor} $|$ \footnotesize\emph{University of Cambridge}}{2026 -- Present}
+    {\small{\begin{justify}
+    Supervised 14 undergraduates in \textbf{Machine Learning and Real-World Data} and in \textbf{Object-oriented Programming}.
+    \end{justify}}}
+
+  \resumeProjectHeading
+    {\small \textbf{Mentoring and Outreach}}{2024 -- Present}
+  \resumeItemListStart
+    \resumeItem{\textbf{AIM PhD Programme} (2026) -- University of Cambridge: supporting PhD applicants.}
+    \resumeItem{\textbf{AIM Explore} (2026) -- University of Cambridge: mentoring students applying to a postgraduate course.}
+    \resumeItem{\textbf{Lead The Future} (2026): mentoring Italian students pursuing international academic and professional careers.}
+    \resumeItem{\textbf{YEP, We Can!} (2024) -- Ortygia Foundation : mentoring young women applying to STEM courses.}
+    \resumeItem{\textbf{SheTech} (2024): regional ambassador promoting women's participation in STEM.}
+    \resumeItem{\textbf{Student's Tutor} (2023) -- University of Calabria: advising students on admissions and graduation.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+% \section{Scholarships \& International Experience}
+% \resumeSubHeadingListStart
+%   \resumeProjectHeading
+%     {\small \textbf{Young Envoys Scholarship (YES)}}{2026}
+%     {\small{\begin{justify}
+%     Selected for the Young Envoys Scholarship programme with the Cambridge University Engineering Society, visiting universities including \textbf{Xi'an Jiaotong University}, \textbf{Northwestern Polytechnical University}, \textbf{Chang'an University}, \textbf{Hunan University}, and the \textbf{University of Electronic Science and Technology of China}.
+%     \end{justify}}}
+% \resumeSubHeadingListEnd
+
+\section{Entrepreneurial Experience}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\small \textbf{E-LAB Resident}}{Sept. 2026 -- Present}
+    {\small{\begin{justify}
+    Selected as resident for the \textbf{Entrepreneurship Lab at King's College}, supporting founders building technology ventures.
+    \end{justify}}}
+
+  \resumeProjectHeading
+    {\small \textbf{Co-founder \& CTO of Visionary.AI}}{Aug. 2025 -- Present}
+    {\small{\begin{justify}
+    Co-founded an innovative, prize-winning startup developing next-generation eyewear technology for health monitoring. Leading the technical and product development; \textbf{co-invented and filed a patent}.
+    \end{justify}}}
+\resumeSubHeadingListEnd
+
+\section{Work experience}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\small \textbf{Technical IT Staff} $|$ \footnotesize\emph{University of Calabria, Italy}}{Sept. 2024 -- Sept. 2025}
+    {\small{\begin{justify}
+    Technical support and automation for large-scale computing and telecommunications infrastructure of the University of Calabria (Italy); system maintenance, service provisioning, and scripting (Perl, PowerShell).
+    \end{justify}}}
+
+  \resumeProjectHeading
+    {\small \textbf{API Development Internship} $|$ \footnotesize\emph{Cap4Lab, Luxembourg}}{Oct. 2021 -- Dec. 2021}
+    {\small{\begin{justify}
+    Integrated enterprise APIs in an international setting, focusing on backend and system integration for a US company.
+    \end{justify}}}
+
+  \resumeProjectHeading
+    {\small \textbf{Research Internships in Nuclear Physics} $|$ \footnotesize\emph{INFN-LABEC (Florence) \& INFN Frascati (Rome), Italy}}{May 2018}
+    {\small{\begin{justify}
+    Selected for a competitive national internship program in two central state facilities; conducted experimental work in nuclear physics, nanotechnology and cosmic-ray studies (instrumentation, data acquisition, analysis).
+    \end{justify}}}
+\resumeSubHeadingListEnd
+
+\section{Volunteering}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\small \textbf{Rotaract / Rotary District 2102}}{2021 -- Present}
+    {\small{\begin{justify}
+    Active volunteer, taking a \textbf{leadership role in technology outreach and ICT education} and in community engagement.
+    \end{justify}}}
+
+  \resumeProjectHeading
+    {\small \textbf{FAI (National Trust for Italy)}}{2018 -- Present}
+    {\small{\begin{justify}
+    Active volunteer and \textbf{former Local Group Leader}, coordinating the youth group in \textbf{environmental preservation} initiatives.
+    \end{justify}}}
+\resumeSubHeadingListEnd
+
+\section{Leadership}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\small \textbf{Engineering and Academic Governance}}{2022 -- 2025}
+    {\small{\begin{justify}
+\textbf{Co-founder and President} of the largest engineering student association at the University of Calabria (\(\approx\)500 members); \textbf{highest-voted student representative} across multiple university bodies, with \textbf{over 1,700 votes} in a single election.    \end{justify}}}
+\resumeSubHeadingListEnd
+
+\end{document}

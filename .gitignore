@@ -1,2 +1,12 @@
 node_modules/
 .DS_Store
+
+# LaTeX build files for the CV (cv.pdf at the root is built by GitHub Actions)
+cv/*.aux
+cv/*.log
+cv/*.out
+cv/*.fls
+cv/*.fdb_latexmk
+cv/*.synctex.gz
+cv/*.xdv
+cv/cv.pdf

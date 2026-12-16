@@ -1,0 +1,60 @@
+name: Build CV
+
+# Compiles cv/cv.tex and commits the result as cv.pdf at the site root.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "cv/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-cv
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the CV source
+        id: check
+        run: |
+          if grep -q "PASTE-YOUR-CV-HERE" cv/cv.tex; then
+            echo "cv/cv.tex is still the placeholder; skipping build."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+          if grep -Eq '\\usepackage(\[[^]]*\])?\{fontspec\}|\\setmainfont|\\documentclass(\[[^]]*\])?\{(awesome-cv|altacv)\}' cv/cv.tex; then
+            echo "xelatex=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "xelatex=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Compile LaTeX
+        if: steps.check.outputs.skip == 'false'
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: cv
+          root_file: cv.tex
+          latexmk_use_xelatex: ${{ steps.check.outputs.xelatex }}
+
+      - name: Commit cv.pdf
+        if: steps.check.outputs.skip == 'false'
+        run: |
+          cp cv/cv.pdf cv.pdf
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cv.pdf
+          if git diff --cached --quiet; then
+            echo "cv.pdf unchanged."
+            exit 0
+          fi
+          git commit -m "Build cv.pdf from cv/cv.tex"
+          git pull --rebase origin main
+          git push origin HEAD:main
